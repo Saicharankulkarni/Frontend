@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>Photo Booking</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="flex min-h-screen">
+
+  <!-- Sidebar -->
+
+  <div id="sidebar" class="w-64 bg-indigo-700 text-white p-6 md:block hidden">
+    <h1 class="text-2xl font-bold mb-8">📸 PhotoBook</h1>
+
+```
+<button onclick="showDashboard()" class="block mb-4">🏠 Dashboard</button>
+<button onclick="showCreate()" class="block mb-4">➕ Create Booking</button>
+<button onclick="showBookings()" class="block mb-4">📅 My Bookings</button>
+<button onclick="showPhotographers()" class="block mb-4">📸 Photographers</button>
+<button onclick="showProfile()" class="block mb-4">👤 Profile</button>
+
+<button onclick="logout()" class="mt-10 text-red-300">🚪 Logout</button>
+```
+
+  </div>
+
+  <!-- Main -->
+
+  <div class="flex-1 p-6">
+
+```
+<!-- Mobile Menu -->
+<button onclick="toggleMenu()" class="md:hidden mb-4 bg-indigo-600 text-white px-3 py-2 rounded">
+  ☰ Menu
+</button>
+
+<!-- Dashboard -->
+<div id="dashboardSection">
+  <h2 class="text-3xl font-bold">Welcome 👋</h2>
+  <p class="text-gray-600">Manage your photography bookings.</p>
+</div>
+
+<!-- Create Booking -->
+<div id="createSection" class="hidden">
+  <h2 class="text-xl font-bold mb-4">Create Booking</h2>
+  <input id="name" placeholder="Name" class="border p-2 w-full mb-2">
+  <input id="event" placeholder="Event" class="border p-2 w-full mb-2">
+  <input type="date" id="date" class="border p-2 w-full mb-4">
+
+  <button onclick="payNow()" class="bg-green-600 text-white px-4 py-2 rounded">
+    Pay & Book
+  </button>
+</div>
+
+<!-- Bookings -->
+<div id="bookingSection" class="hidden">
+  <h2 class="text-xl font-bold mb-4">My Bookings</h2>
+  <div id="bookingList" class="grid grid-cols-2 gap-4"></div>
+</div>
+
+<!-- Photographers -->
+<div id="photographerSection" class="hidden">
+  <h2 class="text-xl font-bold mb-4">Available Photographers</h2>
+  <div id="photographerList" class="grid grid-cols-2 gap-4"></div>
+</div>
+
+<!-- Profile -->
+<div id="profileSection" class="hidden">
+  <h2 class="text-xl font-bold mb-4">My Profile</h2>
+  <p id="profileEmail"></p>
+</div>
+```
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
